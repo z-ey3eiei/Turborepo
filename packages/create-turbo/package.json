@@ -23,7 +23,7 @@
     "commander": "11.0.0",
     "fs-extra": "11.1.1",
     "picocolors": "1.0.1",
-    "semver": "7.7.3",
+    "semver": "7.8.6",
     "update-check": "1.5.4"
   },
   "devDependencies": {
